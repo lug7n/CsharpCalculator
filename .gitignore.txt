@@ -1,0 +1,84 @@
+## Compiled source ##
+####################
+*.dll
+*.exe
+*.pdb
+*.cache
+*.obj
+*.bin
+*.tmp
+*.bak
+*.log
+*.svclog
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.dbmdl
+*.opendb
+
+## Visual Studio folders ##
+###########################
+.vs/
+.vscode/
+.idea/
+_ReSharper*/
+_TeamCity*
+*.DotSettings.user
+
+## Build results ##
+##################
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Tt]emp/
+[Tt]empPE/
+out/
+artifacts/
+TestResults/
+*.TestResults/
+*.coverage
+*.coveragexml
+
+## NuGet Packages ##
+###################
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+*.NuGet.config
+.nuget/
+
+## ASP.NET Scaffolding ##
+########################
+ScaffoldingReadMe.txt
+
+## Publish ##
+#############
+*.publishsettings
+app.publish/
+
+## TFS ##
+#########
+$tf/
+
+## Rider / JetBrains ##
+######################
+.idea/
+*.sln.iml
+
+## Others ##
+############
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+## Azure Functions ##
+####################
+local.settings.json
+
+## Entity Framework Migrations ##
+################################
+Migrations/
+
+##
